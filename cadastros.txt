@@ -1,0 +1,1 @@
+{'gabriel': {'senha': '123', 'playlists': {}, 'musicas_curtidas': []}, 'admin': {'senha': '123', 'playlists': {}, 'musicas_curtidas': []}}
